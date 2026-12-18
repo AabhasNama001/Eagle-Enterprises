@@ -4,12 +4,12 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 
 const leaders = [
   {
-    name: "Mahesh",
+    name: "Mahesh Sigarkanti",
     role: "MD",
     image: "/images/team/mahesh.png",
   },
   {
-    name: "Chief Executive Officer",
+    name: "Prakash Sigarkanti",
     role: "CEO",
     image: "/images/team/brother.png",
   },
