@@ -5,9 +5,9 @@ import { whatsappUrl } from "@/lib/whatsapp";
 
 export function Hero() {
   return (
-    <section id="home" className="relative flex min-h-[100svh] items-center overflow-hidden bg-navy">
-      <Image src="/images/hero/hero.jpg" alt="VMC machine at the Eagle Enterprises shop floor in Pune" fill priority sizes="100vw" className="object-cover" />
-      <div className="absolute inset-0 bg-gradient-to-r from-navy via-navy/85 to-navy/40" aria-hidden />
+    <section id="home" className="relative flex min-h-svh items-center overflow-hidden bg-navy">
+      <Image src="/images/hero/hero.png" alt="VMC machine at the Eagle Enterprises shop floor in Pune" fill priority sizes="100vw" className="object-cover" />
+      <div className="absolute inset-0 bg-linear-to-r from-navy via-navy/85 to-navy/40" aria-hidden />
       <div className="blueprint absolute inset-0 opacity-40" aria-hidden />
       <div className="relative mx-auto w-full max-w-7xl px-5 pb-20 pt-32 lg:px-8">
         <p className="rise inline-flex items-center gap-3 text-xs font-bold uppercase tracking-[0.3em] text-ember"><span className="h-px w-10 bg-ember" />Precision Engineering &amp; Manufacturing</p>

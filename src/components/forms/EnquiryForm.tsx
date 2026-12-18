@@ -64,7 +64,7 @@ export function EnquiryForm() {
       <div className="sm:col-span-2"><label htmlFor="message" className="text-sm font-semibold text-navy">Project Details / Message *</label><textarea id="message" name="message" rows={5} required maxLength={4000} className={field} {...aria("message")} />{err("message")}</div>
       <div className="sm:col-span-2"><label htmlFor="attachment" className="text-sm font-semibold text-navy">Attach drawing / specification (optional)</label><input id="attachment" name="attachment" type="file" accept=".pdf,.dwg,.dxf,.step,.stp,.igs,.iges,.png,.jpg,.jpeg,.doc,.docx,.xls,.xlsx,.zip" className="mt-2 block w-full text-sm file:mr-4 file:border-0 file:bg-navy file:px-4 file:py-3 file:font-semibold file:text-white" /><p className="mt-1 text-xs text-charcoal/60">Max 5 MB. PDF, DWG, DXF, STEP, IGES, images, Office files, ZIP.</p></div>
       {/* Honeypot — hidden from people, filled by bots */}
-      <div aria-hidden className="absolute -left-[9999px]"><label>Website<input name="website" tabIndex={-1} autoComplete="off" /></label></div>
+      <div aria-hidden className="absolute left-[-9999px]"><label>Website<input name="website" tabIndex={-1} autoComplete="off" /></label></div>
       {status === "error" && <p role="alert" className="border-l-4 border-red-600 bg-red-50 p-4 text-sm text-red-700 sm:col-span-2">{serverMsg}</p>}
       <button type="submit" disabled={status === "sending"} className="inline-flex min-h-13 items-center justify-center gap-2 bg-ember px-8 py-4 font-semibold text-white transition-colors hover:bg-ember-dark disabled:opacity-60 sm:col-span-2">
         {status === "sending" ? <><Loader2 className="h-4 w-4 animate-spin" aria-hidden /> Sending…</> : "Submit Enquiry"}

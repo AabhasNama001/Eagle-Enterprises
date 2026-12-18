@@ -10,6 +10,7 @@ import { Industries } from "@/components/sections/Industries";
 import { Clients } from "@/components/sections/Clients";
 import { Vision } from "@/components/sections/Vision";
 import { Contact } from "@/components/sections/Contact";
+import { Team } from "@/components/sections/Team";
 import { SITE } from "@/lib/constants";
 
 const jsonLd = {
@@ -29,7 +30,7 @@ export default function Home() {
     <>
       <Navbar />
       <main>
-        <Hero /><About /><Capabilities /><Infrastructure /><Quality /><Industries /><Clients /><Vision /><Contact />
+        <Hero /><About /><Capabilities /><Infrastructure /><Quality /><Industries /><Clients /><Team /><Vision /><Contact />
       </main>
       <Footer />
       <WhatsAppButton />
